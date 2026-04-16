@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ÉLITE CUISINE | Private Chef Service</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dadada",
+                        "on-tertiary-container": "#4e4432",
+                        "inverse-surface": "#2f3131",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-primary-fixed": "#241a00",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed-dim": "#e9c349",
+                        "background": "#f9f9f9",
+                        "primary-fixed": "#ffe088",
+                        "outline": "#7f7663",
+                        "inverse-on-surface": "#f1f1f1",
+                        "outline-variant": "#d0c5af",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#e9c349",
+                        "on-secondary-container": "#636262",
+                        "tertiary-fixed": "#f0e0c8",
+                        "tertiary": "#685d4a",
+                        "tertiary-fixed-dim": "#d3c5ad",
+                        "secondary-container": "#e2dfde",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "primary": "#735c00",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#735c00",
+                        "on-tertiary-fixed": "#221b0b",
+                        "surface": "#f9f9f9",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary-container": "#bfb19a",
+                        "on-secondary-fixed-variant": "#474746",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-container": "#eeeeee",
+                        "secondary": "#5f5e5e",
+                        "on-primary-container": "#554300",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#4d4635",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#4f4533",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-surface": "#1a1c1c",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#d4af37",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #735c00 0%, #d4af37 100%);
+        }
+
+        .text-glow {
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+        <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+            <div class="text-2xl font-serif italic text-yellow-700 dark:text-yellow-500">ÉLITE CUISINE</div>
+            <div class="hidden md:flex space-x-10">
+                <a class="text-yellow-800 dark:text-yellow-400 border-b-2 border-yellow-600 pb-1 font-label uppercase tracking-[0.1em] text-xs"
+                    href="#experience">Experience</a>
+                <a class="text-zinc-600 dark:text-zinc-400 hover:text-yellow-700 transition-colors font-label uppercase tracking-[0.1em] text-xs"
+                    href="#menu">Menu</a>
+                <a class="text-zinc-600 dark:text-zinc-400 hover:text-yellow-700 transition-colors font-label uppercase tracking-[0.1em] text-xs"
+                    href="#howitworks">Funcionamento</a>
+            </div>
+            <a href="#booking"><button
+                    class="text-yellow-800 dark:text-yellow-400 border-b-2 border-yellow-600 pb-1 font-label uppercase tracking-[0.1em] text-xs"
+                    class="gold-gradient text-white px-8 py-3 text-[0.75rem] uppercase tracking-[0.15em] font-label font-bold hover:opacity-90 transition-opacity">
+                    Contato
+                </button></a>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-zinc-950/60 z-10"></div>
+        <img class="absolute inset-0 w-full h-full object-cover"
+            data-alt="Professional chef in white uniform precisely plating a gourmet dish in a dark, moody luxury kitchen with dramatic rim lighting"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfT5iyNAmRXvzM_0ittouTplcxDstwgSX23flww697yaxKaC4XKS9uA9TCwKOhYesir5KF6ZMwEV1fEnTX2tU9K0qDx7kTHZEpsVOVyyp8-h-IlN-MIyGEdEGx50nfvbM49XqPN6KGhRganZWcB3qhRgLEKVwm_iTCdapfLfg3KAtDa_UdAFGOskdLeIIsBGwTMSWR6jApAeRTuYxCECbSm5ThVENNHXNWX6YXgqn7OiAQAkOP-M8ecTQfMrTISTMNBBkeuJn6gcwD" />
+        <div class="relative z-20 text-center max-w-5xl px-6">
+            <h1
+                class="font-headline italic text-5xl md:text-7xl lg:text-8xl text-white mb-8 tracking-tight leading-tight">
+                Uma experiência gastronômica <br /> sem sair de casa
+            </h1>
+            <p class="text-surface-bright/90 font-body text-lg md:text-xl max-w-2xl mx-auto mb-12 font-light">
+                Um chef profissional preparando um jantar exclusivo para você e seus convidados. A alta gastronomia no
+                conforto da sua residência.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a class="gold-gradient text-white px-10 py-4 text-[0.75rem] uppercase tracking-[0.15em] font-label font-bold hover:scale-[1.02] transition-transform"
+                    href="#experience">
+                    Ver experiência
+                </a>
+                <a class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-4 text-[0.75rem] uppercase tracking-[0.15em] font-label font-bold hover:bg-white/20 transition-all"
+                    href="#menu">
+                    Cardápio
+                </a>
+            </div>
+        </div>
+    </header>
+    <!-- Experiência: Immersive Storytelling -->
+    <section class="py-32 bg-surface" id="experience">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="relative">
+                    <div class="aspect-[4/5] relative z-20 overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Close-up of a chef hands arranging microgreens on a modern black ceramic plate with colorful sauces"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZAOO14IcmhKvNnweSzKRZ27zzdKOIWmkz0rpMFMvECsBjMQ26robKRQcFygNCbhMv61UxnYGI0pdr2MuojlyGY_mSg17WpoYg0Ypq6h1HriBA1KkrjJra7ca20pJI2yaBY_1mUxpTO2Adwnf8MDLyqihbRHgIgJ7a-A_EH8P1lykxjy92ZP373vGt06oUkrk_cGb_rSvs-z9stuFwnT8CUBLRyKWwiNuj3fznDWS1mmvV8WGQ5jYmq_S7KPxoPxb_g_kG-PxCo6dh" />
+                    </div>
+                    <div
+                        class="absolute -bottom-12 -right-12 w-2/3 aspect-square z-10 hidden lg:block overflow-hidden border-[16px] border-surface">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A smiling chef in a crisp white uniform interacting warmly with guests around a dinner table"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX1sHNegV83rPcFIaP2QvNTPx1Gw9wHQ6Qb-aSkHCo4HQL4eqEnzYHRIqAY3Q9aoc_50RrG9tnFI3mCvkDh39GOd3O1S-oVEM1jkTOsKrp-xPlIWoxwDyOGfE3j6GP26K_sxLhrhzLtWcNXbqhaFoPVd_wuSTAeUcYmHKFOiRul0thWhu64mXYfxlyU4WBbTO7hE3akb1SSGvFAsjq8amj_nlBNyHbsWGclBoqnjo7jnScY87iG50p1PNk8pPTtLcZWgZWpHxwTIp7" />
+                    </div>
+                </div>
+                <div>
+                    <span class="font-label text-primary uppercase tracking-[0.2em] text-xs block mb-6">A Arte de
+                        Receber</span>
+                    <p class="text-on-surface-variant leading-relaxed text-lg mb-8 font-light">
+                        A Élite Cuisine redefine o conceito de jantar privado. Desde a seleção rigorosa de ingredientes
+                        sazonais até a finalização impecável na sua mesa, cada detalhe é orquestrado para transformar
+                        sua noite em uma obra de arte efêmera.
+                    </p>
+                    <div class="grid grid-cols-2 gap-12 mt-12">
+                        <div>
+                            <h4 class="font-headline text-2xl mb-2 italic">A Chegada</h4>
+                            <p class="text-sm text-on-surface-variant">O chef assume sua cozinha, trazendo frescor e
+                                técnica profissional.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-headline text-2xl mb-2 italic">O Brinde</h4>
+                            <p class="text-sm text-on-surface-variant">Sinta-se um convidado em sua própria casa
+                                enquanto cuidamos de tudo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Cardápio Section -->
+    <section class="py-32 bg-surface-container-low" id="menu">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="text-center mb-24">
+                <span class="font-label text-primary uppercase tracking-[0.2em] text-xs block mb-4">Curadoria
+                    Gastronômica</span>
+                <h2 class="font-headline text-5xl md:text-6xl text-on-surface italic">Coleções Autorais</h2>
+            </div>
+            <div class="space-y-32">
+                <!-- Section: Entradas -->
+                <div>
+                    <div class="flex items-baseline gap-8 mb-12">
+                        <h3 class="font-headline text-4xl italic">Entradas</h3>
+                        <div class="h-px bg-outline-variant flex-grow opacity-30"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                        <div class="group">
+                            <div class="aspect-video mb-6 overflow-hidden">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                    data-alt="Modern gourmet salad with roasted beets, goat cheese pearls, and edible flowers on a minimalist stone plate"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjzyF4yLbwT_2u498D3KSZiLHU-Wo7vQBvidAgJprY_zBvHLgJT-1A0W00gdMRtrsTyh8v3kXwoD75oqHG2lIVfjlkvwCuEgtmVFDgmfdyF2DWXNaQGitoc7-RprRjPckqOigQfIzuUjNVs58wjsK6o7AGUhJJ-z84Cn1kfI8DoRTnKh6iLYekmHxOzaxAnDhlhye93g0nOxtCj3nqFGMwNc0DaWCKWGBSiKF9NNtlSYP4PeRhp8gZsq1RwXZmtsg7QZ404CtVwAeQ" />
+                            </div>
+                            <h4 class="font-headline text-2xl mb-2 italic">Carpaccio de Beterraba Defumada</h4>
+                            <p class="text-on-surface-variant text-sm font-light">Lâminas de beterraba orgânica, mousse
+                                de queijo de cabra, praliné de nozes e brotos cítricos.</p>
+                        </div>
+                        <div class="group">
+                            <div class="aspect-video mb-6 overflow-hidden">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                    data-alt="Pan-seared scallops served on a bed of pea puree with crispy pancetta crumbles and herb oil"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq8wrI_Nxtp4wR1ov-RZhyH0k6w_vJ7ysiVrl6GWCHXhXZGLTHUtf50au6IEY86JOP7h0svF211gSKJQB1SfPT1cnVc93eSZHtWnLcLHJyutbLt1k7x1X3X52Df6yh1fYqUzqGgi0RMJ20YRJWBERCSqkfydTJDuyqMN15AImQIQrDhmlkEv76RIcPM60Ef1l9NJhqT3bSk7aS5Ox6Q5ybUB27NiBlT8NPCcV7oytWOim1CHbqWmdqs82BzixpCpuqjt905AbXOy3E" />
+                            </div>
+                            <h4 class="font-headline text-2xl mb-2 italic">Vieiras em Crosta de Ervas</h4>
+                            <p class="text-on-surface-variant text-sm font-light">Vieiras frescas grelhadas, purê de
+                                ervilhas mentoladas e crocante de presunto serrano.</p>
+                        </div>
+                        <div class="group">
+                            <div class="aspect-video mb-6 overflow-hidden">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                    data-alt="Artisanal steak tartare topped with a cured quail egg yolk and served with sourdough crisps"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxFoYF9otpRleYzVYjlandcxkqXO_8zo3B0zMUTHepJk_X0YvBUYo72xooaRG6INNhn8vMdAc-08PVDrg5WAbWdRMKLbze2ZIYBN3Jer8AhwEThUPg_I9_RQqH0A8Z8EMEHhPq0TqPrvQl9P3LxX4wWqXFLxEa9FH0AlBu-DJJObjY_GcrTaraFvDvXKAg5JWw4VMgz_cUJvCzFCa5uPsUcmJpwgafAy_b1MNNvG8FYmfI9erdy_pUWVP4XZyf3UaQMmoeWpo_Rwsj" />
+                            </div>
+                            <h4 class="font-headline text-2xl mb-2 italic">Tartare de Angus</h4>
+                            <p class="text-on-surface-variant text-sm font-light">Filé mignon cortado na ponta da faca,
+                                gema curada, alcaparras baby e chips de pão de fermentação natural.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pratos Principais -->
+                <div class="lg:pl-24">
+                    <div class="flex items-baseline gap-8 mb-12">
+                        <div class="h-px bg-outline-variant flex-grow opacity-30"></div>
+                        <h3 class="font-headline text-4xl italic">Pratos Principais</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                        <div class="flex flex-col md:flex-row gap-8 items-center">
+                            <div class="w-full md:w-1/2 aspect-square overflow-hidden">
+                                <img class="w-full h-full object-cover"
+                                    data-alt="Elegant plating of roasted duck breast with cherry reduction, parsnip puree and charred baby carrots"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCft77BdShcpMhKZ2a8VBZDtOcLg9Ni54v8QjWEK1TIGnj41aG96Q_Pz6-zEaWMCgliJmfkncpyGJIf2cRWZs_YPlL2G4dMS2PiMablg9In_yehxHu4el8ENvq8dXqd7ih2HaEPvj3fvEZ-tBWtotzosN_vtjHCk125MFIMPvVNP8M48azqPXNYba3fUBs4t2qz_V1LVIIdlOPGGzcKuLqyleExxBM8DDAYbdSMJB4pm9tMLeXd5ubg2KujSJqYjhS0k2FVAvqBaVZa" />
+                            </div>
+                            <div class="w-full md:w-1/2">
+                                <h4 class="font-headline text-2xl mb-4 italic">Magret de Pato ao Porto</h4>
+                                <p class="text-on-surface-variant text-sm font-light leading-relaxed">Peito de pato
+                                    grelhado, redução de vinho do Porto e cerejas negras, servido com mousseline de
+                                    mandioquinha.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-8 items-center">
+                            <div class="w-full md:w-1/2 aspect-square overflow-hidden">
+                                <img class="w-full h-full object-cover"
+                                    data-alt="Miso-glazed salmon fillet served over black venere rice with steamed bok choy"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOqiJ59v79SmktdDyHZ_eJOZrShdWUESFmGcm5JFWjGgxMd8RzYWxUogljE-mOeh98rBI8kZj6CU0vHGzCVTjzcSyxhm6ZzhJAHm3xiBocbRD3GPjwrRtmwRs_BS2cDPHur1ZtLG27866gA1AW2r6U4uNf7-Iu27tWZGZoSyJbGxgQJEzM_E-qkl6D-SFKApWTlWDREANEVQzS13sY4AfJW3bDowR2YCXh3Q-q2WaxDCUo0NO5F08V6TwKrvrMcj2GQ2LLcAOhl9wx" />
+                            </div>
+                            <div class="w-full md:w-1/2">
+                                <h4 class="font-headline text-2xl mb-4 italic">Robalo em Crosta de Sal</h4>
+                                <p class="text-on-surface-variant text-sm font-light leading-relaxed">Filé de robalo
+                                    selado, arroz negro com frutos do mar e emulsão de limão siciliano e açafrão.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Como Funciona Section -->
+    <section class="py-32 bg-white" id="howitworks">
+        <div class="max-w-screen-xl mx-auto px-8">
+            <div class="text-center mb-24">
+                <span class="font-label text-primary uppercase tracking-[0.2em] text-xs block mb-4">A Jornada</span>
+                <h2 class="font-headline text-5xl md:text-6xl text-on-surface italic">Como funciona</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div
+                    class="p-12 bg-surface-container-low border-b-4 border-transparent hover:border-primary transition-all group">
+                    <span
+                        class="font-headline text-4xl text-primary/30 mb-8 block group-hover:text-primary transition-colors">01.</span>
+                    <h4 class="font-headline text-2xl mb-4 italic">Escolha do menu</h4>
+                    <p class="text-sm font-light text-on-surface-variant">Personalize cada detalhe do cardápio com nossa
+                        curadoria.</p>
+                </div>
+                <div
+                    class="p-12 bg-surface-container border-b-4 border-transparent hover:border-primary transition-all group">
+                    <span
+                        class="font-headline text-4xl text-primary/30 mb-8 block group-hover:text-primary transition-colors">02.</span>
+                    <h4 class="font-headline text-2xl mb-4 italic">Agendamento</h4>
+                    <p class="text-sm font-light text-on-surface-variant">Defina a data e local. Nós cuidamos da
+                        logística de insumos.</p>
+                </div>
+                <div
+                    class="p-12 bg-surface-container-low border-b-4 border-transparent hover:border-primary transition-all group">
+                    <span
+                        class="font-headline text-4xl text-primary/30 mb-8 block group-hover:text-primary transition-colors">03.</span>
+                    <h4 class="font-headline text-2xl mb-4 italic">Preparo no local</h4>
+                    <p class="text-sm font-light text-on-surface-variant">O chef chega horas antes para transformar sua
+                        cozinha em um bistrô.</p>
+                </div>
+                <div
+                    class="p-12 bg-surface-container border-b-4 border-transparent hover:border-primary transition-all group">
+                    <span
+                        class="font-headline text-4xl text-primary/30 mb-8 block group-hover:text-primary transition-colors">04.</span>
+                    <h4 class="font-headline text-2xl mb-4 italic">Experiência completa</h4>
+                    <p class="text-sm font-light text-on-surface-variant">Serviço de mesa impecável e cozinha limpa ao
+                        final do evento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Diferenciais -->
+    <section class="py-24 bg-on-surface text-surface">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="text-center">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-6 block">restaurant</span>
+                    <h5 class="font-headline text-xl mb-3 italic">Experiência personalizada</h5>
+                    <p class="text-xs uppercase tracking-widest text-surface/60">Feito sob medida</p>
+                </div>
+                <div class="text-center">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-6 block">eco</span>
+                    <h5 class="font-headline text-xl mb-3 italic">Ingredientes premium</h5>
+                    <p class="text-xs uppercase tracking-widest text-surface/60">Apenas o melhor</p>
+                </div>
+                <div class="text-center">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-6 block">verified_user</span>
+                    <h5 class="font-headline text-xl mb-3 italic">Atendimento exclusivo</h5>
+                    <p class="text-xs uppercase tracking-widest text-surface/60">Foco total em você</p>
+                </div>
+                <div class="text-center">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-6 block">home_pin</span>
+                    <h5 class="font-headline text-xl mb-3 italic">Conforto em casa</h5>
+                    <p class="text-xs uppercase tracking-widest text-surface/60">Privacidade absoluta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contato/Reserva Section -->
+    <section class="py-32 bg-surface-container-highest" id="booking">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex flex-col lg:flex-row gap-24">
+                <div class="lg:w-1/2">
+                    <h2 class="font-headline text-5xl md:text-6xl mb-8 italic">Reserve sua experiência</h2>
+                    <p class="text-on-surface-variant mb-12 font-light text-lg">
+                        Comece a planejar sua próxima celebração gastronômica agora mesmo. Nossa equipe entrará em
+                        contato em até 24 horas para personalizar seu evento.
+                    </p>
+                    <a class="inline-flex items-center gap-4 bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-5 transition-colors mb-12"
+                        href="https://wa.me/41987426394?text=MENSAGEM">
+                        <svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.437 2.503 1.163 3.474L6.5 18.5l3.201-.838c.883.513 1.9.81 2.982.81 3.173 0 5.756-2.583 5.756-5.756 0-3.174-2.582-5.756-5.756-5.756h.248zm4.331 8.243c-.159.451-.789.827-1.1.865-.31.039-.707.05-1.125-.102-.271-.1-.664-.241-1.161-.453-1.956-.833-3.23-2.83-3.328-2.96-.098-.13-.732-.974-.732-1.87 0-.897.469-1.339.637-1.517.169-.178.43-.223.606-.223.177 0 .354.004.508.01.161.007.38-.061.595.454.215.515.736 1.796.8 1.932.063.136.105.295.015.477-.09.182-.136.295-.272.454-.136.159-.285.355-.407.476-.136.136-.28.285-.12.56.159.272.71 1.171 1.523 1.895.632.562 1.161.737 1.434.873.272.136.431.114.59-.068.159-.182.681-.795.862-1.067.182-.272.363-.227.613-.136.25.091 1.588.75 1.861.886.272.136.454.204.522.318.068.113.068.658-.09 1.109z">
+                            </path>
+                        </svg>
+                        <span class="font-label uppercase tracking-widest font-bold">Conversar pelo WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-zinc-100 dark:bg-zinc-900 border-t border-zinc-200 dark:border-zinc-800">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-16 max-w-screen-2xl mx-auto">
+            <div class="text-xl font-serif text-zinc-900 dark:text-zinc-100 mb-8 md:mb-0">ÉLITE CUISINE</div>
+            <div class="flex gap-12 mb-8 md:mb-0">
+                <a class="text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors font-label uppercase tracking-widest text-[0.65rem]"
+                    href="#">Privacy Policy</a>
+                <a class="text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors font-label uppercase tracking-widest text-[0.65rem]"
+                    href="#">Terms of Service</a>
+                <a class="text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors font-label uppercase tracking-widest text-[0.65rem]"
+                    href="#">Press Inquiry</a>
+            </div>
+            <p class="text-zinc-400 text-[0.65rem] font-label tracking-widest">© 2024 Élite Cuisine. The Digital Maître
+                D’.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
